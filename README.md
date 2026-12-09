@@ -1,82 +1,100 @@
-# 👋 Hi, I'm Akash Deep Das
+# Rhombus Power – Geospatial Data Labeling & Spatial Data Processing
 
-### 🚀 Cloud Infrastructure Engineer | AI & Data Science Enthusiast | Software Developer
+### GIS | QGIS | KML to SHP | Polygon Digitization | Spatial Data Validation | QA/QC
 
-I'm a technology professional with a background in Computer Science and hands-on experience in Cloud Infrastructure, OpenStack, GIS, Python, Data Analytics, and Software Development.
+Welcome to my Rhombus Power Geospatial Data Processing repository.
 
-I enjoy building scalable solutions, automating workflows, exploring AI technologies, and solving real-world technical challenges.
+This repository showcases my professional experience as a **Data Labeling Specialist (Geospatial)**, working remotely with Rhombus Power since May 2026.
 
-### 💼 Professional Experience
+My work focuses on geospatial data preparation, vector digitization, spatial attribute assignment, boundary delineation, and quality assurance using QGIS and geospatial data formats.
 
-- ☁️ **Cloud Infrastructure:** Working with OpenStack, High Availability (HA), Linux, networking, storage, and virtualization.
-- 🤖 **AI & Data Science:** Python, Machine Learning, data processing, and analytics.
-- 🗺️ **GIS & Geospatial:** QGIS, KML, SHP, Google Maps, spatial data processing, and validation.
-- 💻 **Software Development:** Backend development, APIs, databases, and full-stack applications.
+## Professional Experience
 
-### 🛠️ Technical Skills
+**RHOMBUS POWER (Freelance)**
 
-**Programming & Development**
-- Python, Java, JavaScript, PHP, SQL, Bash
-- Django, CodeIgniter, HTML, CSS, React, Node.js
+**Data Labeling Specialist (Geospatial) | May 2026 – October 2026 | Remote**
 
-**AI & Data Science**
-- Machine Learning, Data Analytics
-- Pandas, NumPy, Scikit-learn
-- TensorFlow, PyTorch
-- Power BI, Tableau, Matplotlib
+- Converted KML datasets into SHP (Shapefile) vector layers using QGIS.
+- Performed polygon digitization and geographical boundary delineation.
+- Assigned, updated, and validated spatial attributes for geospatial datasets.
+- Conducted spatial data cleaning, verification, and quality control.
+- Performed QA/QC checks to maintain approximately 95% target accuracy.
+- Processed geospatial information using Google Earth and QGIS.
+- Supported geospatial data preparation, documentation, and reporting.
 
-**Cloud & DevOps**
-- OpenStack (Nova, Neutron, Cinder, Glance, Heat)
-- Linux, Ubuntu, Docker, Kubernetes
-- VMware, KVM, Ceph, AWS
-- Cloud Automation and Infrastructure Management
+## Technical Skills
 
-**GIS & Data Engineering**
-- QGIS, KML, SHP, Google Earth
-- Geospatial Data Processing
-- Spatial Validation and QA/QC
-- Data Transformation and ETL
+**GIS & Geospatial Technologies**
+- QGIS
+- Google Earth
+- KML and SHP
+- Vector Data Digitization
+- Polygon Delineation
+- Spatial Data Processing
+- Geospatial Attribute Management
+- Spatial Validation
 
-**Tools & Platforms**
-- Git & GitHub
-- Jupyter Notebook
-- MySQL
-- Excel
+**Data Processing & Quality Assurance**
+- Geospatial Data Cleaning
+- Data Labeling and Annotation
+- Spatial Data Transformation
+- QA/QC and Accuracy Assessment
+- Boundary Verification
+- Attribute Validation
 
-### 📌 Featured Projects
+**Tools & Technologies**
+- QGIS
+- Google Earth
+- Python
+- Microsoft Excel
+- KML and Shapefile Formats
 
-- ☁️ **OpenStack HA Cloud Deployment** – Multi-node cloud infrastructure, networking, storage, and service integration.
-- 🗺️ **GIS Data Conversion & Validation** – KML-to-SHP conversion, polygon digitization, and spatial QA/QC.
-- 📊 **Data Analytics Dashboards** – Business intelligence and KPI reporting using Power BI and Excel.
-- 💻 **School ERP System** – PHP, CodeIgniter, JavaScript, and MySQL-based application development.
-- 🌐 **Full-Stack Applications** – Restaurant Management and Movie Ticket Booking systems.
+## Key Responsibilities
 
-### 🌱 Currently Exploring
+| Area | Activities |
+|---|---|
+| Data Conversion | KML to SHP transformation |
+| Digitization | Polygon creation and boundary delineation |
+| Attribute Management | Spatial attribute assignment and editing |
+| Data Validation | Geometry and attribute verification |
+| Quality Assurance | QA/QC and accuracy checks |
+| Reporting | Data documentation and progress reporting |
 
-- Generative AI and Large Language Models (LLMs)
-- Advanced Machine Learning
-- Kubernetes and Cloud-Native Technologies
-- Cloud Automation and DevOps
-- AI-powered Applications
+## Project Workflow
 
-### 🚀 Entrepreneurship
+1. Import and inspect KML geospatial datasets.
+2. Analyze geographical boundaries using Google Earth and QGIS.
+3. Perform polygon digitization and boundary delineation.
+4. Convert and export datasets into SHP format.
+5. Assign and validate spatial attributes.
+6. Perform spatial data cleaning and QA/QC.
+7. Verify final datasets against project requirements.
 
-Building **[NoMorePlans.com](https://nomoreplans.com)** – A platform focused on travel, events, celebrations, business planning, and technology services.
+## Key Achievements
 
-### 📊 GitHub Statistics
+- Maintained approximately 95% target accuracy in geospatial data labeling and validation.
+- Developed practical experience in KML-to-SHP conversion and vector data processing.
+- Improved proficiency in polygon digitization, boundary delineation, and spatial quality control.
+- Delivered geospatial data processing tasks in a remote project environment.
 
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Akash-Deep-Das&show_icons=true&theme=tokyonight)
+## Tools Used
 
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Akash-Deep-Das&layout=compact&theme=tokyonight)
+QGIS | Google Earth | KML | SHP | Python | Microsoft Excel
 
-### 🤝 Let's Connect
+## About Me
 
-- 📧 Email: akashdeepdas.connect@gmail.com
-- 💼 LinkedIn: [Connect with me](https://www.linkedin.com/in/akash-deepda001/)
-- 💻 GitHub: [Akash-Deep-Das](https://github.com/Akash-Deep-Das)
-- 🌐 Website: [NoMorePlans.com](https://nomoreplans.com)
+I am a technology professional with a background in Computer Science and experience spanning Cloud Infrastructure, GIS, Geospatial Data Processing, Python, and Data Analytics.
+
+My professional interests include Remote Sensing, Geographic Information Systems, Spatial Data Science, AI-powered geospatial applications, and automation.
+
+I enjoy combining geospatial technologies and data-driven approaches to solve real-world problems.
+
+## Connect With Me
+
+- **Email:** akashdeepdas.connect@gmail.com
+- **LinkedIn:** https://www.linkedin.com/in/akash-deepda001/
+- **GitHub:** https://github.com/Akash-Deep-Das
 
 ---
 
-⭐ *Building. Learning. Innovating. Growing.*
-
+*Geospatial Data | Spatial Intelligence | Quality | Accuracy | Innovation*
